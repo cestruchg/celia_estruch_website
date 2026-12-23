@@ -1,7 +1,7 @@
 ---
 title: "Cèlia Estruch-Garcia"
 description-meta: "Academic Website Cèlia Estruch-Garcia"
-image: "profile_photo_lse_cut.png"
+image: "profile_photo_lse_square.jpg"
 logo: "logo.png"
 page-navigation: false
 toc: false
@@ -20,7 +20,7 @@ format:
 <!-- LEFT COLUMN -->
 <div style="flex: 0 0 280px; text-align: left; margin-right: 2rem;">
 
-<img src="profile_photo_lse_cut.png" alt="Cèlia Estruch Garcia" style="width: 100%; border-radius: 8px;">
+<img src="profile_photo_lse_square.jpg" alt="Cèlia Estruch Garcia" style="width: 100%; border-radius: 8px;">
 
 
 <p><strong>Cèlia Estruch Garcia</strong><br>
