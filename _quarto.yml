@@ -12,6 +12,8 @@ website:
   title: "Cèlia Estruch-Garcia"
   site-url: https://celiaestruch.cat
   search: false
+  favicon: logoweb.png
+  open-graph: true
   navbar:
     right:
       - text: Home
