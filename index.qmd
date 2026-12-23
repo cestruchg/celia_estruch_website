@@ -1,8 +1,8 @@
 ---
 title: "Cèlia Estruch-Garcia"
 description-meta: "Academic Website Cèlia Estruch-Garcia"
-image: "profile_photo_lse_square.jpg"
-logo: "logo.png"
+image: "logoweb.png"
+logo: "logoweb.png"
 page-navigation: false
 toc: false
 page-layout: full
